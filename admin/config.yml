@@ -3,7 +3,7 @@ backend:
   name: github
   repo: GITHUB_USER/REPO_NAME
   branch: main
-  base_url: https://amanssg.online
+  base_url: https://www.amanssg.online
   auth_endpoint: api/auth
 locale: ar
 media_folder: assets/uploads
