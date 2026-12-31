@@ -1,0 +1,516 @@
+{
+ "seo": {
+  "title": "أمان للخدمات المتكاملة | أمن وحراسة ونظافة ولوجستيات في مصر",
+  "description": "أمن وحراسة، نظافة، ولوجستيات من أمان للخدمات المتكاملة بالتعاون مع معًا لحلمك، في مختلف محافظات مصر."
+ },
+ "hero": {
+  "since_ar": "نصنع الأمان بثقة منذ 2016",
+  "since_en": "Building trust and security since 2016",
+  "sub_ar": "خبرة أكثر من 11 عامًا في الإمارات العربية المتحدة وجمهورية مصر العربية",
+  "sub_en": "Over 11 years of experience in the United Arab Emirates and the Arab Republic of Egypt",
+  "title_ar": "أمان للخدمات المتكاملة (AMANSSG)",
+  "title_en": "Aman Integrated Services (AMANSSG)",
+  "intro_ar": "كيان موحد يضم تحت مظلته «معًا لحلمك» ودعم التعليم واللغات والترجمة، والشحن اللوجستي والمنتجات، والنظافة، واللاندسكيب. كل خدماتك في مكان واحد.",
+  "intro_en": "One umbrella for Maan Le Helmak (education, languages, translation), logistics, cleaning and landscaping. All your services in one place.",
+  "image": "/assets/img/profile.webp",
+  "logo": "/assets/img/photo-1.webp",
+  "partner": "/assets/img/maan.webp"
+ },
+ "contact": {
+  "call": "01000496552",
+  "whatsapp": "01507779152",
+  "facebook": "https://www.facebook.com/share/1KrTmJYTyx/",
+  "sheet": "",
+  "email": "info@amansecurity.net"
+ },
+ "stats": [
+  {
+   "n": 99,
+   "prefix": "+",
+   "ar": "عميل",
+   "en": "Clients"
+  },
+  {
+   "n": 199,
+   "prefix": "+",
+   "ar": "موقع أمني",
+   "en": "Guarded sites"
+  },
+  {
+   "n": 2016,
+   "prefix": "",
+   "ar": "في السوق منذ",
+   "en": "In business since"
+  },
+  {
+   "n": 11,
+   "prefix": "+",
+   "ar": "عامًا من الخبرة",
+   "en": "Years of experience"
+  }
+ ],
+ "services": [
+  {
+   "division": "aman",
+   "ar": "الأمن والحراسة وحماية الشخصيات (VIP)",
+   "en": "Security, Guarding & VIP Protection"
+  },
+  {
+   "division": "aman",
+   "ar": "إدارة وتخطيط المشاريع",
+   "en": "Project Planning & Management"
+  },
+  {
+   "division": "aman",
+   "ar": "صيانة المباني والمرافق",
+   "en": "Building & Facility Maintenance"
+  },
+  {
+   "division": "aman",
+   "ar": "الإنشاءات والتشطيبات",
+   "en": "Construction & Finishing"
+  },
+  {
+   "division": "aman",
+   "ar": "النظافة والتعقيم وتنسيق الموقع",
+   "en": "Cleaning, Sanitization & Landscaping"
+  },
+  {
+   "division": "aman",
+   "ar": "إدارة المخلفات الصلبة وإعادة التدوير",
+   "en": "Solid Waste & Recycling"
+  },
+  {
+   "division": "aman",
+   "ar": "اللوجستيات وتوريد المنتجات",
+   "en": "Logistics & Supply"
+  },
+  {
+   "division": "aman",
+   "ar": "الاستشارات القانونية",
+   "en": "Legal Consulting"
+  },
+  {
+   "division": "helmak",
+   "ar": "الدعم التعليمي والتدريب",
+   "en": "Education Support & Training"
+  },
+  {
+   "division": "helmak",
+   "ar": "الترجمة والخدمات المساندة",
+   "en": "Translation & Support"
+  },
+  {
+   "division": "helmak",
+   "ar": "دعم وتوجيه المشروعات",
+   "en": "Venture Guidance"
+  },
+  {
+   "division": "helmak",
+   "ar": "المساندة الميدانية والبيئية",
+   "en": "Field & Environmental Support"
+  }
+ ],
+ "gallery": [
+  {
+   "image": "/assets/img/photo-9.webp",
+   "ar": "فريق AGSS أثناء التأمين",
+   "en": "AGSS team on duty"
+  },
+  {
+   "image": "/assets/img/photo-10.webp",
+   "ar": "فريق الأمن بالزي الرسمي",
+   "en": "Uniformed security team"
+  },
+  {
+   "image": "/assets/img/photo-11.webp",
+   "ar": "تأمين زيارة ميدانية",
+   "en": "Securing a field visit"
+  },
+  {
+   "image": "/assets/img/photo-12.webp",
+   "ar": "تأمين الوفود",
+   "en": "Delegation security"
+  },
+  {
+   "image": "/assets/img/photo-13.webp",
+   "ar": "تأمين المناسبات والحفلات",
+   "en": "Event security"
+  },
+  {
+   "image": "/assets/img/photo-14.webp",
+   "ar": "فريق تأمين الفعاليات",
+   "en": "Event team"
+  },
+  {
+   "image": "/assets/img/photo-15.webp",
+   "ar": "الإشراف الميداني",
+   "en": "Field supervision"
+  },
+  {
+   "image": "/assets/img/photo-16.webp",
+   "ar": "تأمين الفعاليات العامة",
+   "en": "Public event security"
+  },
+  {
+   "image": "/assets/img/photo-17.webp",
+   "ar": "تنظيم المواقع والمرور",
+   "en": "Site & traffic control"
+  },
+  {
+   "image": "/assets/img/photo-18.webp",
+   "ar": "لقطة من العمل",
+   "en": "A moment at work"
+  }
+ ],
+ "posters": [
+  {
+   "image": "/assets/img/photo-3.webp",
+   "ar": "الأمن والحراسة",
+   "en": "Security & guarding"
+  },
+  {
+   "image": "/assets/img/photo-4.webp",
+   "ar": "الشحن واللوجستيات",
+   "en": "Logistics & shipping"
+  },
+  {
+   "image": "/assets/img/photo-5.webp",
+   "ar": "النظافة",
+   "en": "Cleaning"
+  },
+  {
+   "image": "/assets/img/photo-6.webp",
+   "ar": "اللاندسكيب",
+   "en": "Landscaping"
+  },
+  {
+   "image": "/assets/img/photo-7.webp",
+   "ar": "إعادة التدوير",
+   "en": "Recycling"
+  },
+  {
+   "image": "/assets/img/photo-8.webp",
+   "ar": "خدماتنا",
+   "en": "Our services"
+  }
+ ],
+ "merge": "/assets/img/merge.webp",
+ "clients": "/assets/img/photo-23.webp",
+ "certs": [
+  {
+   "ar": "شهادة ISO 9001",
+   "en": "ISO 9001 certificate"
+  },
+  {
+   "ar": "رخصة وزارة الداخلية لحراسة المنشآت من الداخل",
+   "en": "Ministry of Interior license for indoor facility guarding"
+  },
+  {
+   "ar": "علامة «معًا لحلمك» المسجلة، الفئة 41",
+   "en": "Registered “Maan Le Helmak” trademark, Class 41"
+  },
+  {
+   "ar": "سجل تجاري",
+   "en": "Commercial register"
+  },
+  {
+   "ar": "بطاقة ضريبية",
+   "en": "Tax card"
+  }
+ ],
+ "features": [
+  {
+   "image": "/assets/img/icon-19.webp",
+   "ar": "تنفيذ التعليمات المستديمة والطارئة للموقع والمنشأة، والسيطرة على المداخل والمخارج، وحماية الأسوار الجانبية من المتسللين، وتسجيل حركة الزائرين.",
+   "en": "We carry out standing and emergency site instructions, control entrances and exits, protect perimeter walls and log visitors."
+  },
+  {
+   "image": "/assets/img/icon-20.webp",
+   "ar": "طورت أمان لتضم حراس أمن على أعلى مستوى من التدريب للحفاظ على أمن العديد من الفنادق وسلامة نزلائها.",
+   "en": "Aman has grown to include highly trained guards who protect many hotels and their guests."
+  },
+  {
+   "image": "/assets/img/icon-21.webp",
+   "ar": "خدمات أمنية موثوقة من قبل عملائنا المتميزين، للحفاظ على الأمن وسلامة الزائرين في المناسبات بفريق أمن مدرب جيدًا.",
+   "en": "Security trusted by our distinguished clients, keeping event visitors safe with a well-trained team."
+  },
+  {
+   "image": "/assets/img/icon-22.webp",
+   "ar": "يخضع حراسنا لتدريب إضافي لزيادة معرفتهم ومهاراتهم في العلاقات العامة. هدفنا توفير أكثر من مجرد منتج أمان كامل.",
+   "en": "Our guards take extra training in public relations. Our goal is to offer more than just a security product."
+  }
+ ],
+ "why": [
+  {
+   "ar": "نقطة تنسيق واحدة",
+   "en": "One point of coordination"
+  },
+  {
+   "ar": "عقود مرنة",
+   "en": "Flexible contracts"
+  },
+  {
+   "ar": "سرعة استجابة دون أعباء إدارية",
+   "en": "Fast response without admin burden"
+  }
+ ],
+ "client_types": [
+  {
+   "ar": "فرد",
+   "en": "Individual"
+  },
+  {
+   "ar": "شركة",
+   "en": "Company"
+  },
+  {
+   "ar": "مؤسسة حكومية أو تعليمية",
+   "en": "Government / educational"
+  }
+ ],
+ "nav": {
+  "home": {
+   "ar": "الرئيسية",
+   "en": "Home"
+  },
+  "services": {
+   "ar": "الخدمات",
+   "en": "Services"
+  },
+  "booking": {
+   "ar": "احجز خدمة",
+   "en": "Booking"
+  },
+  "gallery": {
+   "ar": "الصور",
+   "en": "Gallery"
+  }
+ },
+ "form": {
+  "name": {
+   "ar": "الاسم الكامل",
+   "en": "Full name"
+  },
+  "phone": {
+   "ar": "رقم الهاتف / واتساب",
+   "en": "Phone / WhatsApp"
+  },
+  "type": {
+   "ar": "نوع العميل",
+   "en": "Client type"
+  },
+  "service": {
+   "ar": "القسم والخدمة",
+   "en": "Division & service"
+  },
+  "place": {
+   "ar": "المحافظة والعنوان",
+   "en": "Governorate & address"
+  },
+  "date": {
+   "ar": "التاريخ المفضل",
+   "en": "Preferred date"
+  },
+  "time": {
+   "ar": "الوقت المفضل",
+   "en": "Preferred time"
+  },
+  "notes": {
+   "ar": "تفاصيل وملاحظات",
+   "en": "Notes"
+  }
+ },
+ "text": {
+  "t1": {
+   "ar": "اتصل الآن",
+   "en": "Call now"
+  },
+  "t2": {
+   "ar": "رقم واتساب",
+   "en": "WhatsApp"
+  },
+  "t3": {
+   "ar": "صفحتنا على فيسبوك",
+   "en": "Our Facebook page"
+  },
+  "t4": {
+   "ar": "علامة «معًا لحلمك» المسجلة، الفئة 41",
+   "en": "Registered “Maan Le Helmak” trademark, Class 41"
+  },
+  "t5": {
+   "ar": "رخصة وزارة الداخلية لحراسة المنشآت من الداخل",
+   "en": "Ministry of Interior license for indoor facility guarding"
+  },
+  "t6": {
+   "ar": "أمانك مسؤوليتنا",
+   "en": "Your safety is our job"
+  },
+  "t7": {
+   "ar": "منشأتك وضيوفك ومناسبتك تستحق فريقًا حاضرًا ومنتبهًا. من أول مكالمة نحدد احتياجك ونجهز لك خطة تأمين مناسبة، فتتفرغ لشغلك وأنت مطمئن.",
+   "en": "Your site, guests and events deserve an alert team. From the first call we learn what you need and plan your security, so you can focus on your work."
+  },
+  "t8": {
+   "ar": "رؤيتنا",
+   "en": "Vision"
+  },
+  "t9": {
+   "ar": "السعي الدائم للتميز في صناعة الأمن مع الحفاظ على قيمنا، بالشراكة مع عملائنا وفريق عملنا.",
+   "en": "Constant excellence in security without giving up our values, in partnership with clients and team."
+  },
+  "t10": {
+   "ar": "مهمتنا",
+   "en": "Mission"
+  },
+  "t11": {
+   "ar": "حلول وخدمات أمنية فعالة للأشخاص والمنشآت، مصممة حسب احتياج كل عميل.",
+   "en": "Effective security for people and facilities, shaped to each client’s needs."
+  },
+  "t12": {
+   "ar": "لماذا تختارنا؟",
+   "en": "Why choose us?"
+  },
+  "t13": {
+   "ar": "امتدادنا في الإمارات",
+   "en": "Our presence in the UAE"
+  },
+  "t14": {
+   "ar": "خبرة إقليمية في خدمة السوق المصري",
+   "en": "Regional experience serving Egypt"
+  },
+  "t15": {
+   "ar": "لأمان حضور في دولة الإمارات العربية المتحدة من خلال مكتبها في رأس الخيمة، ونضع هذه الخبرة في خدمة عملائنا في مصر.",
+   "en": "Aman is present in the United Arab Emirates through its Ras Al Khaimah office, and brings that experience to clients in Egypt."
+  },
+  "t16": {
+   "ar": "من عملائنا في الإمارات",
+   "en": "Our clients in the UAE"
+  },
+  "t17": {
+   "ar": "من قلب الميدان",
+   "en": "From the field"
+  },
+  "t18": {
+   "ar": "صور حقيقية لفرقنا أثناء العمل.",
+   "en": "Real photos of our teams at work."
+  },
+  "t19": {
+   "ar": "لوجو أمان",
+   "en": "Aman logo"
+  },
+  "t20": {
+   "ar": "لوجو معًا لحلمك",
+   "en": "Maan Le Helmak logo"
+  },
+  "t21": {
+   "ar": "احجز خدمتك الآن",
+   "en": "Book your service now"
+  },
+  "t22": {
+   "ar": "هوية أمان: الزي والسيارة والمقر والتطبيق",
+   "en": "Aman identity: uniform, van, offices and app"
+  },
+  "t23": {
+   "ar": "لماذا مظلة أمان الموحدة؟",
+   "en": "Why the Aman umbrella?"
+  },
+  "t24": {
+   "ar": "اختر القسم",
+   "en": "Choose a division"
+  },
+  "t25": {
+   "ar": "الاعتمادات",
+   "en": "Accreditations"
+  },
+  "t26": {
+   "ar": "من أجل راحتك",
+   "en": "For your convenience"
+  },
+  "t27": {
+   "ar": "تم دمج أمان للخدمات المتكاملة مع «معًا لحلمك».",
+   "en": "Aman Integrated Services has joined with Maan Le Helmak."
+  },
+  "t28": {
+   "ar": "الشراكة بين أمان ومعًا لحلمك",
+   "en": "Aman and Maan Le Helmak partnership"
+  },
+  "t29": {
+   "ar": "تواصل معنا",
+   "en": "Contact us"
+  },
+  "t30": {
+   "ar": "الخدمات",
+   "en": "Services"
+  },
+  "t31": {
+   "ar": "الكل",
+   "en": "All"
+  },
+  "t32": {
+   "ar": "طلب هذه الخدمة",
+   "en": "Request"
+  },
+  "t33": {
+   "ar": "خدماتنا بالصور",
+   "en": "Our services in pictures"
+  },
+  "t34": {
+   "ar": "الشهادات والاعتمادات",
+   "en": "Certificates"
+  },
+  "t35": {
+   "ar": "اختر",
+   "en": "Choose"
+  },
+  "t36": {
+   "ar": "احجز خدمة",
+   "en": "Book a service"
+  },
+  "t37": {
+   "ar": "إرسال الطلب",
+   "en": "Send request"
+  },
+  "t38": {
+   "ar": "ملخص طلبك",
+   "en": "Summary"
+  },
+  "t39": {
+   "ar": "نسخ ملخص الطلب",
+   "en": "Copy summary"
+  },
+  "t40": {
+   "ar": "إرسال عبر واتساب",
+   "en": "Send on WhatsApp"
+  },
+  "t41": {
+   "ar": "تم النسخ",
+   "en": "Copied"
+  },
+  "t42": {
+   "ar": "تعذر النسخ، انسخ النص يدويًا",
+   "en": "Copy failed, copy manually"
+  },
+  "t43": {
+   "ar": "رقم غير صحيح",
+   "en": "Invalid number"
+  },
+  "t44": {
+   "ar": "طلب جديد من أمان",
+   "en": "New Aman request"
+  },
+  "footer": {
+   "ar": "أمان للخدمات المتكاملة × معًا لحلمك",
+   "en": "أمان للخدمات المتكاملة × معًا لحلمك"
+  }
+ },
+ "divisions": {
+  "aman": {
+   "ar": "أمان للخدمات المتكاملة",
+   "en": "Aman Integrated Services"
+  },
+  "helmak": {
+   "ar": "معًا لحلمك",
+   "en": "Maan Le Helmak"
+  }
+ }
+}

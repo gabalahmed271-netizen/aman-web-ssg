@@ -39,4 +39,3 @@ h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;backg
 .fab a:hover,.fab a:focus-visible{transform:translateX(4px);box-shadow:0 0 24px currentColor,0 8px 22px #0008}.fab a:hover span,.fab a:focus-visible span{max-width:150px;opacity:1;margin-left:10px}
 .fab .wa,.wa{background:#25D366}.fab .fb,.fb{background:#1877F2}.fab .call{background:#166534}.contact.wa{color:#052E16}
 .fab .wa{animation:ring 2s infinite}@media(prefers-reduced-motion:reduce){.fab .wa{animation:none}}
-.intro{display:block;width:100%;max-width:640px;margin:0 auto 14px;aspect-ratio:1;border-radius:18px;border:2px solid var(--line);background:#000}

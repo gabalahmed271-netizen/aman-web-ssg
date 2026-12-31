@@ -1,11 +1,7 @@
-# موقع أمان + لوحة التحكم
-
-1. ارفع محتويات هذا الفولدر على GitHub (فرع main).
-2. في Netlify: Add new site ثم Import from Git. اترك Build command فارغًا، وPublish directory = `.`
-3. ادخل decapbridge.com، واضغط Add site، واربطه بالـ repository ورابط موقع Netlify.
-4. انسخ كود backend الذي يظهر لك وضعه مكان قسم backend في `admin/config.yml`، ثم احفظ (commit).
-5. من DecapBridge ادعُ العميل بإيميله.
-6. العميل يدخل على `موقعك/admin`، يعدّل، ثم يضغط Publish. التحديث يظهر بعد دقيقة أو دقيقتين.
-
-ملاحظات: الموقع لا يعمل بفتح index.html مباشرة من الجهاز، لأنه يقرأ ملفات content.
-للتجربة محليًا: `npx serve .`
+# موقع أمان + لوحة التحكم (Vercel)
+1. اسم المشروع بيتكتب في admin/config.yml تلقائي وقت النشر. تأكد بس إن base_url هو دومين الموقع.
+2. GitHub > Settings > Developer settings > OAuth Apps:
+   - Homepage URL: https://amanssg.online
+   - Authorization callback URL: https://amanssg.online/api/callback
+3. Vercel > Settings > Environment Variables: أضف GITHUB_CLIENT_ID و GITHUB_CLIENT_SECRET ثم اعمل Redeploy.
+4. الدخول: https://amanssg.online/admin/

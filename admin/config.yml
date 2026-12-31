@@ -1,11 +1,548 @@
-# بدّل قسم backend بالكود اللي هيظهرلك في DecapBridge
+# اسم المشروع بيتملي تلقائي وقت النشر على Vercel
 backend:
-  name: git-gateway
+  name: github
   repo: GITHUB_USER/REPO_NAME
   branch: main
-  identity_url: https://auth.decapbridge.com/sites/SITE_ID
-  gateway_url: https://gateway.decapbridge.com
-media_folder: "assets/uploads"
-public_folder: "assets/uploads"
-locale: "en"
-collections: [{"name": "site", "label": "محتوى الموقع", "files": [{"name": "main", "label": "العنوان والأرقام المعروضة", "file": "content/main.json", "fields": [{"name": "title_ar", "label": "العنوان الرئيسي (عربي)", "widget": "string"}, {"name": "title_en", "label": "العنوان الرئيسي (إنجليزي)", "widget": "string"}, {"name": "since_ar", "label": "سطر منذ 2016 (عربي)", "widget": "string"}, {"name": "since_en", "label": "سطر منذ 2016 (إنجليزي)", "widget": "string"}, {"name": "sub_ar", "label": "سطر الخبرة (عربي)", "widget": "string"}, {"name": "sub_en", "label": "سطر الخبرة (إنجليزي)", "widget": "string"}, {"name": "stats", "label": "العدادات", "widget": "list", "fields": [{"name": "number", "label": "الرقم", "widget": "number", "value_type": "int"}, {"name": "prefix", "label": "علامة قبل الرقم", "widget": "string", "required": false}, {"name": "ar", "label": "بالعربي", "widget": "string"}, {"name": "en", "label": "بالإنجليزي", "widget": "string"}]}, {"name": "seo_title", "label": "عنوان الموقع في جوجل", "widget": "string"}, {"name": "seo_description", "label": "وصف الموقع في جوجل", "widget": "text"}]}, {"name": "info", "label": "التليفونات والروابط والشهادات", "file": "content/info.json", "fields": [{"name": "whatsapp", "label": "رقم الواتساب", "widget": "string", "pattern": ["^01[0-9]{9}$", "اكتب 11 رقم يبدأ بـ 01"]}, {"name": "call", "label": "رقم الاتصال", "widget": "string", "pattern": ["^01[0-9]{9}$", "اكتب 11 رقم يبدأ بـ 01"]}, {"name": "facebook", "label": "لينك فيسبوك", "widget": "string", "pattern": ["^https://", "لازم يبدأ بـ https://"]}, {"name": "sheet", "label": "لينك Google Sheet (Apps Script)", "widget": "string", "required": false}, {"name": "certificates", "label": "الشهادات والاعتمادات", "widget": "list", "fields": [{"name": "ar", "label": "بالعربي", "widget": "string"}, {"name": "en", "label": "بالإنجليزي", "widget": "string"}]}]}, {"name": "services", "label": "الخدمات", "file": "content/services.json", "fields": [{"name": "items", "label": "قائمة الخدمات", "widget": "list", "fields": [{"name": "ar", "label": "بالعربي", "widget": "string"}, {"name": "en", "label": "بالإنجليزي", "widget": "string"}, {"name": "division", "label": "القسم", "widget": "select", "options": [{"label": "أمان", "value": "aman"}, {"label": "معًا لحلمك", "value": "helmak"}]}]}]}, {"name": "media", "label": "الصور والفيديو", "file": "content/media.json", "fields": [{"name": "logo", "label": "لوجو أمان", "widget": "image"}, {"name": "maan", "label": "لوجو معًا لحلمك", "widget": "image"}, {"name": "hero", "label": "الصورة الرئيسية", "widget": "image"}, {"name": "merge", "label": "بوستر الدمج", "widget": "image"}, {"name": "clients", "label": "لوجوهات العملاء", "widget": "image"}, {"name": "video", "label": "الفيديو التعريفي", "widget": "file"}, {"name": "poster", "label": "صورة غلاف الفيديو", "widget": "image"}, {"name": "gallery", "label": "معرض الصور", "widget": "list", "fields": [{"name": "image", "label": "الصورة", "widget": "image"}, {"name": "ar", "label": "بالعربي", "widget": "string"}, {"name": "en", "label": "بالإنجليزي", "widget": "string"}]}, {"name": "posters", "label": "صور الخدمات", "widget": "list", "fields": [{"name": "image", "label": "الصورة", "widget": "image"}, {"name": "ar", "label": "بالعربي", "widget": "string"}, {"name": "en", "label": "بالإنجليزي", "widget": "string"}]}]}]}]
+  base_url: https://amanssg.online
+  auth_endpoint: api/auth
+locale: ar
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: site
+    label: "محتوى الموقع"
+    files:
+    - name: content
+      label: "تعديل الموقع"
+      file: content/site.json
+      fields:
+      - name: hero
+        label: "الواجهة"
+        widget: object
+        collapsed: true
+        fields:
+          - {name: title_ar, label: "العنوان الرئيسي (عربي)", widget: string, required: false}
+          - {name: title_en, label: "العنوان الرئيسي (English)", widget: string, required: false}
+          - {name: intro_ar, label: "المقدمة (عربي)", widget: text, required: false}
+          - {name: intro_en, label: "المقدمة (English)", widget: text, required: false}
+          - {name: since_ar, label: "سطر منذ 2016 (عربي)", widget: string, required: false}
+          - {name: since_en, label: "سطر منذ 2016 (English)", widget: string, required: false}
+          - {name: sub_ar, label: "سطر الخبرة (عربي)", widget: string, required: false}
+          - {name: sub_en, label: "سطر الخبرة (English)", widget: string, required: false}
+          - {name: image, label: "الصورة الرئيسية", widget: image, required: false}
+          - {name: logo, label: "لوجو أمان", widget: image, required: false}
+          - {name: partner, label: "لوجو معًا لحلمك", widget: image, required: false}
+      - name: contact
+        label: "التواصل"
+        widget: object
+        collapsed: true
+        fields:
+          - {name: call, label: "رقم الاتصال", widget: string, required: false}
+          - {name: whatsapp, label: "رقم الواتساب", widget: string, required: false}
+          - {name: facebook, label: "لينك فيسبوك", widget: string, required: false}
+          - {name: email, label: "الإيميل", widget: string, required: false}
+          - {name: sheet, label: "لينك Google Sheet (ينتهي بـ exec)", widget: string, required: false}
+      - name: services
+        label: "الخدمات"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: division, label: "القسم", widget: select, options: [{label: "أمان", value: aman}, {label: "معًا لحلمك", value: helmak}]}
+          - {name: ar, label: "الخدمة بالعربي", widget: string}
+          - {name: en, label: "بالإنجليزي", widget: string}
+      - name: stats
+        label: "العدادات"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: n, label: "الرقم", widget: number, value_type: int}
+          - {name: prefix, label: "علامة قبل الرقم", widget: string, required: false}
+          - {name: ar, label: "العنوان بالعربي", widget: string, required: false}
+          - {name: en, label: "بالإنجليزي", widget: string, required: false}
+      - name: gallery
+        label: "معرض الصور"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: image, label: "الصورة", widget: image, required: false}
+          - {name: ar, label: "العنوان بالعربي", widget: string, required: false}
+          - {name: en, label: "بالإنجليزي", widget: string, required: false}
+      - name: posters
+        label: "صور الخدمات"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: image, label: "الصورة", widget: image, required: false}
+          - {name: ar, label: "العنوان بالعربي", widget: string, required: false}
+          - {name: en, label: "بالإنجليزي", widget: string, required: false}
+      - name: certs
+        label: "الشهادات"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: ar, label: "العنوان بالعربي", widget: string, required: false}
+          - {name: en, label: "بالإنجليزي", widget: string, required: false}
+      - {name: merge, label: "بوستر الدمج", widget: image}
+      - {name: clients, label: "لوجوهات العملاء", widget: image}
+      - name: seo
+        label: "الظهور في جوجل"
+        widget: object
+        collapsed: true
+        fields:
+          - {name: title, label: "عنوان الموقع", widget: string, required: false}
+          - {name: description, label: "وصف الموقع", widget: text, required: false}
+      - name: text
+        label: "العناوين والنصوص"
+        widget: object
+        collapsed: true
+        fields:
+          - name: t1
+            label: "اتصل الآن"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t2
+            label: "رقم واتساب"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t3
+            label: "صفحتنا على فيسبوك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t4
+            label: "علامة «معًا لحلمك» المسجلة، الفئة 41"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t5
+            label: "رخصة وزارة الداخلية لحراسة المنشآت من الداخل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t6
+            label: "أمانك مسؤوليتنا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t7
+            label: "منشأتك وضيوفك ومناسبتك تستحق فريقًا حاضرًا ومنتبهً"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t8
+            label: "رؤيتنا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t9
+            label: "السعي الدائم للتميز في صناعة الأمن مع الحفاظ على ق"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t10
+            label: "مهمتنا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t11
+            label: "حلول وخدمات أمنية فعالة للأشخاص والمنشآت، مصممة حس"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t12
+            label: "لماذا تختارنا؟"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t13
+            label: "امتدادنا في الإمارات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t14
+            label: "خبرة إقليمية في خدمة السوق المصري"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t15
+            label: "لأمان حضور في دولة الإمارات العربية المتحدة من خلا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t16
+            label: "من عملائنا في الإمارات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t17
+            label: "من قلب الميدان"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t18
+            label: "صور حقيقية لفرقنا أثناء العمل."
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t19
+            label: "لوجو أمان"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t20
+            label: "لوجو معًا لحلمك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t21
+            label: "احجز خدمتك الآن"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t22
+            label: "هوية أمان: الزي والسيارة والمقر والتطبيق"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t23
+            label: "لماذا مظلة أمان الموحدة؟"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t24
+            label: "اختر القسم"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t25
+            label: "الاعتمادات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t26
+            label: "من أجل راحتك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t27
+            label: "تم دمج أمان للخدمات المتكاملة مع «معًا لحلمك»."
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t28
+            label: "الشراكة بين أمان ومعًا لحلمك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t29
+            label: "تواصل معنا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t30
+            label: "الخدمات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t31
+            label: "الكل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t32
+            label: "طلب هذه الخدمة"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t33
+            label: "خدماتنا بالصور"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t34
+            label: "الشهادات والاعتمادات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t35
+            label: "اختر"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t36
+            label: "احجز خدمة"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t37
+            label: "إرسال الطلب"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t38
+            label: "ملخص طلبك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t39
+            label: "نسخ ملخص الطلب"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t40
+            label: "إرسال عبر واتساب"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t41
+            label: "تم النسخ"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t42
+            label: "تعذر النسخ، انسخ النص يدويًا"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t43
+            label: "رقم غير صحيح"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: t44
+            label: "طلب جديد من أمان"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: footer
+            label: "أمان للخدمات المتكاملة × معًا لحلمك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+      - name: nav
+        label: "أزرار القائمة"
+        widget: object
+        collapsed: true
+        fields:
+          - name: home
+            label: "الرئيسية"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: services
+            label: "الخدمات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: booking
+            label: "احجز خدمة"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: gallery
+            label: "الصور"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+      - name: divisions
+        label: "أسماء الأقسام"
+        widget: object
+        collapsed: true
+        fields:
+          - name: aman
+            label: "أمان للخدمات المتكاملة"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: helmak
+            label: "معًا لحلمك"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+      - name: form
+        label: "خانات نموذج الحجز"
+        widget: object
+        collapsed: true
+        fields:
+          - name: name
+            label: "الاسم الكامل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: phone
+            label: "رقم الهاتف / واتساب"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: type
+            label: "نوع العميل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: service
+            label: "القسم والخدمة"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: place
+            label: "المحافظة والعنوان"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: date
+            label: "التاريخ المفضل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: time
+            label: "الوقت المفضل"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+          - name: notes
+            label: "تفاصيل وملاحظات"
+            widget: object
+            collapsed: true
+            fields:
+              - {name: ar, label: "عربي", widget: text, required: false}
+              - {name: en, label: "English", widget: text, required: false}
+      - name: features
+        label: "كروت لماذا تختارنا"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: image, label: "الأيقونة", widget: image, required: false}
+          - {name: ar, label: "عربي", widget: text, required: false}
+          - {name: en, label: "English", widget: text, required: false}
+      - name: why
+        label: "نقاط مظلة أمان"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: ar, label: "عربي", widget: text, required: false}
+          - {name: en, label: "English", widget: text, required: false}
+      - name: client_types
+        label: "أنواع العملاء"
+        widget: list
+        collapsed: true
+        fields:
+          - {name: ar, label: "عربي", widget: text, required: false}
+          - {name: en, label: "English", widget: text, required: false}
