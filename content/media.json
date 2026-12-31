@@ -1,0 +1,93 @@
+{
+ "logo": "assets/img/photo-1.webp",
+ "maan": "assets/img/maan.webp",
+ "hero": "assets/img/profile.webp",
+ "merge": "assets/img/merge.webp",
+ "clients": "assets/img/photo-23.webp",
+ "video": "assets/video/intro.mp4",
+ "poster": "assets/img/poster.webp",
+ "gallery": [
+  {
+   "image": "assets/img/photo-9.webp",
+   "ar": "فريق AGSS أثناء التأمين",
+   "en": "AGSS team on duty"
+  },
+  {
+   "image": "assets/img/photo-10.webp",
+   "ar": "فريق الأمن بالزي الرسمي",
+   "en": "Uniformed security team"
+  },
+  {
+   "image": "assets/img/photo-11.webp",
+   "ar": "تأمين زيارة ميدانية",
+   "en": "Securing a field visit"
+  },
+  {
+   "image": "assets/img/photo-12.webp",
+   "ar": "تأمين الوفود",
+   "en": "Delegation security"
+  },
+  {
+   "image": "assets/img/photo-13.webp",
+   "ar": "تأمين المناسبات والحفلات",
+   "en": "Event security"
+  },
+  {
+   "image": "assets/img/photo-14.webp",
+   "ar": "فريق تأمين الفعاليات",
+   "en": "Event team"
+  },
+  {
+   "image": "assets/img/photo-15.webp",
+   "ar": "الإشراف الميداني",
+   "en": "Field supervision"
+  },
+  {
+   "image": "assets/img/photo-16.webp",
+   "ar": "تأمين الفعاليات العامة",
+   "en": "Public event security"
+  },
+  {
+   "image": "assets/img/photo-17.webp",
+   "ar": "تنظيم المواقع والمرور",
+   "en": "Site & traffic control"
+  },
+  {
+   "image": "assets/img/photo-18.webp",
+   "ar": "لقطة من العمل",
+   "en": "A moment at work"
+  }
+ ],
+ "posters": [
+  {
+   "image": "assets/img/photo-3.webp",
+   "ar": "الأمن والحراسة",
+   "en": "Security & guarding"
+  },
+  {
+   "image": "assets/img/photo-4.webp",
+   "ar": "الشحن واللوجستيات",
+   "en": "Logistics & shipping"
+  },
+  {
+   "image": "assets/img/photo-5.webp",
+   "ar": "النظافة",
+   "en": "Cleaning"
+  },
+  {
+   "image": "assets/img/photo-6.webp",
+   "ar": "اللاندسكيب",
+   "en": "Landscaping"
+  },
+  {
+   "image": "assets/img/photo-7.webp",
+   "ar": "إعادة التدوير",
+   "en": "Recycling"
+  },
+  {
+   "image": "assets/img/photo-8.webp",
+   "ar": "خدماتنا",
+   "en": "Our services"
+  }
+ ]
+}

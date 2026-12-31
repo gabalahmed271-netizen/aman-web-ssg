@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "ar": "الأمن والحراسة وحماية الشخصيات (VIP)",
+   "en": "Security, Guarding & VIP Protection",
+   "division": "aman"
+  },
+  {
+   "ar": "إدارة وتخطيط المشاريع",
+   "en": "Project Planning & Management",
+   "division": "aman"
+  },
+  {
+   "ar": "صيانة المباني والمرافق",
+   "en": "Building & Facility Maintenance",
+   "division": "aman"
+  },
+  {
+   "ar": "الإنشاءات والتشطيبات",
+   "en": "Construction & Finishing",
+   "division": "aman"
+  },
+  {
+   "ar": "النظافة والتعقيم وتنسيق الموقع",
+   "en": "Cleaning, Sanitization & Landscaping",
+   "division": "aman"
+  },
+  {
+   "ar": "إدارة المخلفات الصلبة وإعادة التدوير",
+   "en": "Solid Waste & Recycling",
+   "division": "aman"
+  },
+  {
+   "ar": "اللوجستيات وتوريد المنتجات",
+   "en": "Logistics & Supply",
+   "division": "aman"
+  },
+  {
+   "ar": "الاستشارات القانونية",
+   "en": "Legal Consulting",
+   "division": "aman"
+  },
+  {
+   "ar": "الدعم التعليمي والتدريب",
+   "en": "Education Support & Training",
+   "division": "helmak"
+  },
+  {
+   "ar": "الترجمة والخدمات المساندة",
+   "en": "Translation & Support",
+   "division": "helmak"
+  },
+  {
+   "ar": "دعم وتوجيه المشروعات",
+   "en": "Venture Guidance",
+   "division": "helmak"
+  },
+  {
+   "ar": "المساندة الميدانية والبيئية",
+   "en": "Field & Environmental Support",
+   "division": "helmak"
+  }
+ ]
+}
