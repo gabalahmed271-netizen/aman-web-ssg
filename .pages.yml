@@ -1,0 +1,93 @@
+media:
+  - name: images
+    input: assets/img
+    output: assets/img
+  - name: videos
+    input: assets/video
+    output: assets/video
+content:
+  - name: info
+    type: file
+    path: content/info.json
+    fields:
+      - name: whatsapp
+        type: string
+      - name: call
+        type: string
+      - name: facebook
+        type: string
+      - name: sheet
+        type: string
+      - name: certificates
+        type: object
+        list: true
+        fields:
+          - name: ar
+            type: string
+          - name: en
+            type: string
+  - name: media
+    type: file
+    path: content/media.json
+    fields:
+      - name: logo
+        type: image
+        options:
+          media: images
+      - name: maan
+        type: image
+        options:
+          media: images
+      - name: hero
+        type: image
+        options:
+          media: images
+      - name: merge
+        type: image
+        options:
+          media: images
+      - name: clients
+        type: image
+        options:
+          media: images
+      - name: video
+        type: file
+        options:
+          media: videos
+      - name: poster
+        type: image
+        options:
+          media: images
+      - name: gallery
+        type: object
+        list: true
+        fields:
+          - name: image
+            type: image
+            options:
+              media: images
+          - name: ar
+            type: string
+          - name: en
+            type: string
+      - name: posters
+        type: object
+        list: true
+        fields:
+          - name: image
+            type: image
+            options:
+              media: images
+          - name: ar
+            type: string
+          - name: en
+            type: string
+  - name: main
+    type: file
+    path: content/main.json
+  - name: services
+    type: file
+    path: content/services.json
+  - name: site
+    type: file
+    path: content/site.json
